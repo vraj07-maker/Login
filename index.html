@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1><u><b>Hello world!</b></u></h1>
+        <br><br>
+    </header>
+
+    <main>
+        <form action="action_page.php" method="POST">
+            <div>
+                <label for="fname">Username:</label>
+                <input type="text" id="fname" name="fname" placeholder="Username" required>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="pass">Password:</label>
+                <input type="Password" id="pass" name="pass" maxlength="10" required>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="bdate">Birthdate:</label>
+                <input type="date" id="bdate" name="bdate">
+            </div>
+
+            <br>
+
+            <div>
+                <label for="gender">Gender:</label>
+                <label>Male</label>
+                <input type="radio" name="gender">
+                <label>Female</label>
+                <input type="radio" name="gender">
+                <label>Other</label>
+                <input type="radio" name="gender">
+            </div>
+
+            <br>
+
+            <div>
+                <label for="city">City:</label>
+                <select id="city" name="city" required>
+                    <option value="Vadodara">Vadodara</option>
+                    <option value="Ahemdabad">Ahemdabad</option>
+                    <option value="Surat">Surat</option>
+                    <option value="Bhavnagar">Bhavnagar</option>
+                </select>
+            </div>
+
+            <br>
+
+            <div>
+                <input type="reset">
+                
+                <input type="Submit">
+            </div>
+        </form>
+    </main>
+    <br><BR>
+    <footer>
+        ~ Made by Vraj
+    </footer>
+
+</body>
+</html>
